@@ -1,0 +1,124 @@
+{
+  "id": "quiz-1",
+  "questions": [
+    {
+      "id": "a7250b09-7a10-4cff-aeae-15e9df4fd2f9",
+      "title": "What is the capital of Germany?",
+      "choices": [
+        "Berlin",
+        "Munich",
+        "Frankfurt"
+      ],
+      "goodChoice": "Berlin",
+      "points": 2
+    },
+    {
+      "id": "e336f2c2-139e-478e-8a09-f4d545d5204e",
+      "title": "5 x 6 = ?",
+      "choices": [
+        "30",
+        "35",
+        "25"
+      ],
+      "goodChoice": "30",
+      "points": 1
+    },
+    {
+      "id": "0d0d8365-209a-422f-a624-083e524594d1",
+      "title": "Which planet is known as the Red Planet?",
+      "choices": [
+        "Earth",
+        "Mars",
+        "Jupiter"
+      ],
+      "goodChoice": "Mars",
+      "points": 2
+    },
+    {
+      "id": "b4736536-84e0-4dc6-91b3-0c64a165df97",
+      "title": "Water freezes at 0 degrees on which scale?",
+      "choices": [
+        "Fahrenheit",
+        "Celsius",
+        "Kelvin"
+      ],
+      "goodChoice": "Celsius",
+      "points": 1
+    },
+    {
+      "id": "7adc45ea-cc02-4555-932e-489eb27e6664",
+      "title": "Which language is used to style web pages?",
+      "choices": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "goodChoice": "CSS",
+      "points": 2
+    }
+  ],
+  "players": [
+    {
+      "id": "d487ec1e-278d-4e4f-9baf-dd82609bfcbe",
+      "name": "Ben",
+      "answers": [
+        {
+          "id": "897b3f0d-f3de-40d7-8ac0-fcf9fe77ed41",
+          "questionId": "a7250b09-7a10-4cff-aeae-15e9df4fd2f9",
+          "answerChoice": "Berlin"
+        },
+        {
+          "id": "69e1e4b2-a561-4b15-bc59-d902b2292e3d",
+          "questionId": "e336f2c2-139e-478e-8a09-f4d545d5204e",
+          "answerChoice": "30"
+        },
+        {
+          "id": "b8a51100-d5f8-4fc1-9e85-0b1de2f83936",
+          "questionId": "0d0d8365-209a-422f-a624-083e524594d1",
+          "answerChoice": "Mars"
+        },
+        {
+          "id": "87598857-8ac4-48d8-aa69-23bd5bd3be6c",
+          "questionId": "b4736536-84e0-4dc6-91b3-0c64a165df97",
+          "answerChoice": "Celsius"
+        },
+        {
+          "id": "6e326a7e-648b-4b9b-aed8-87f2f3410459",
+          "questionId": "7adc45ea-cc02-4555-932e-489eb27e6664",
+          "answerChoice": "CSS"
+        }
+      ]
+    },
+    {
+      "id": "8f1eb9e8-455b-4a88-9742-673a7a4464e3",
+      "name": "John",
+      "answers": [
+        {
+          "id": "16c4c7c1-df37-48a2-a80d-bb6aedd88083",
+          "questionId": "a7250b09-7a10-4cff-aeae-15e9df4fd2f9",
+          "answerChoice": "Munich"
+        },
+        {
+          "id": "aa25094e-3a62-4d7f-a6bf-b6052bc2a2d6",
+          "questionId": "e336f2c2-139e-478e-8a09-f4d545d5204e",
+          "answerChoice": "30"
+        },
+        {
+          "id": "b83e277d-edb4-4a55-a88d-3a3b091165b5",
+          "questionId": "0d0d8365-209a-422f-a624-083e524594d1",
+          "answerChoice": "Jupiter"
+        },
+        {
+          "id": "57b86adc-97da-40fa-ae02-805bb3edcfe4",
+          "questionId": "b4736536-84e0-4dc6-91b3-0c64a165df97",
+          "answerChoice": "Celsius"
+        },
+        {
+          "id": "2d2c495d-adf6-42eb-953f-f6ecf75508e8",
+          "questionId": "7adc45ea-cc02-4555-932e-489eb27e6664",
+          "answerChoice": "JavaScript"
+        }
+      ]
+    }
+  ]
+}
